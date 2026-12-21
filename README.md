@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://jini5098.github.io/og-cover.png" alt="윤진의 작업실 — 직접 만든 웹 앱·게임 18개" width="100%">
+<img src="https://jini5098.github.io/og-cover.png" alt="윤진의 작업실 — 직접 만든 웹 앱·게임 23개" width="100%">
 
 <h1>안녕하세요, 윤진입니다 👋</h1>
 
@@ -27,24 +27,26 @@
 
 ## 🚀 대표작
 
-한곳에 모아 둔 **[작업실](https://jini5098.github.io/)** 에서 18개를 한눈에 볼 수 있어요. 아래는 그중 몇 개입니다.
+한곳에 모아 둔 **[작업실](https://jini5098.github.io/)** 에서 23개를 한눈에 볼 수 있어요. 아래는 그중 몇 개입니다.
 
 | | 프로젝트 | 어떤 건가요 |
 |:--:|:--|:--|
+| <img src="https://jini5098.github.io/thumbs/spell-forge.jpg" width="220" alt="스펠 포지 화면"> | **[스펠 포지 · SPELL FORGE](https://jini5098.github.io/spell-forge/)** | 코어·속성·룬 30종을 조합해 나만의 마법을 벼려 싸우는 모바일 뱀서라이트. 도감 25종·모험가 업적·엔드리스까지 지원해요. |
+| <img src="https://jini5098.github.io/thumbs/flux-arcade.jpg" width="220" alt="FLUX ARCADE 화면"> | **[FLUX ARCADE](https://jini5098.github.io/flux-arcade/)** | 시간 분신 액션부터 연쇄 퍼즐·리듬·타워디펜스까지 12종 네온 아케이드 게임을 한곳에 담은 PWA 모음. |
+| <img src="https://jini5098.github.io/thumbs/money.jpg" width="220" alt="GOLDEN FELT 화면"> | **[GOLDEN FELT](https://jini5098.github.io/money/)** | 슬롯·블랙잭·크래시·플링코·바카라까지 9종 가짜 칩 카지노와 뒷방 클리커. 오늘의 미션과 도감 수집도 있어요. |
 | <img src="https://jini5098.github.io/thumbs/play.jpg" width="220" alt="PITCH 11 화면"> | **[PITCH 11 · AI 풋볼 클럽](https://jini5098.github.io/play/)** | 선수 영입부터 전술, 경기 운영까지 직접 맡는 축구 클럽 게임. 상대 팀 AI가 강화학습으로 움직여요. |
 | <img src="https://jini5098.github.io/thumbs/sampler.jpg" width="220" alt="9패드 송메이커 화면"> | **[9패드 송메이커](https://jini5098.github.io/sampler/)** | 46종 악기와 16스텝 시퀀서, 마스터 이펙트를 담은 웹 샘플러. 기능별로 파일을 나눠 만들었어요. |
 | <img src="https://jini5098.github.io/thumbs/bot.jpg" width="220" alt="로봇뚝딱 화면"> | **[로봇뚝딱](https://jini5098.github.io/bot/)** | 블록 코딩으로 로봇을 조립하고 3D 작업장에서 바로 움직여 보는 메이커. |
 | <img src="https://jini5098.github.io/thumbs/riplune.jpg" width="220" alt="리플룬 화면"> | **[리플룬 Riplune](https://riplune.github.io/)** | 오는 사람 모두가 빛으로 된 아이 하나를 함께 키우는 웹 앱. 색을 먹이고 이름을 지어요. |
 | <img src="https://jini5098.github.io/thumbs/nexus-os.jpg" width="220" alt="NEXUS Tablet OS 화면"> | **[NEXUS Tablet OS](https://jini5098.github.io/nexus-os/)** | 브라우저 안에서 켜지는 태블릿 운영체제 놀이. 음악·카메라·메모·캘린더가 한 화면에. |
-| <img src="https://jini5098.github.io/thumbs/chaebi.jpg" width="220" alt="오늘채비 화면"> | **[오늘채비](https://jini5098.github.io/chaebi/)** | 열면 오늘 날씨와 시간대별 예보, 추천 옷, 챙길 것을 바로 알려 주고 소리로도 읽어 줘요. |
 
 ## 🎮 그 밖에 만든 것
 
 - **게임** — [심심정원](https://jini5098.github.io/toy/) · [파스타 마피아](https://jini5098.github.io/pasta/) · [초능력 서바이벌: 에볼루션](https://jini5098.github.io/shooter/)
 - **음악** — [손맛 샘플러](https://jini5098.github.io/song/)
 - **도구** — [동글 변환기](https://jini5098.github.io/file/) · [타이포 스튜디오](https://jini5098.github.io/typo/) · [Entry-Layer-Folders](https://github.com/jini5098/Entry-Layer-Folders) (엔트리 편집기에 폴더를 더하는 확장)
-- **생활·기록** — [감정 날씨 일기](https://jini5098.github.io/365/) · [가만](https://jini5098.github.io/gaman/) · [나란히 — 오늘의 기록](https://jini5098.github.io/with/)
-- **함께 쓰는 웹앱** — [Live Workspace](https://jini5098.github.io/Canvas/) · [우리반 광장](https://jini5098.github.io/-/) · [LOG — 여행 영어](https://jini5098.github.io/LOG/)
+- **생활** — [오늘채비](https://jini5098.github.io/chaebi/) · [쾌변을 위해](https://jini5098.github.io/food/) · [감정 날씨 일기](https://jini5098.github.io/365/) · [가만](https://jini5098.github.io/gaman/)
+- **함께 쓰는 웹앱** — [원기둥·원뿔·구 마스터](https://jini5098.github.io/shape-master/) · [나란히 — 오늘의 기록](https://jini5098.github.io/with/) · [Live Workspace](https://jini5098.github.io/Canvas/) · [우리반 광장](https://jini5098.github.io/-/) · [LOG — 여행 영어](https://jini5098.github.io/LOG/)
 
 ## 🧩 엔트리에서도 만들어요
 
